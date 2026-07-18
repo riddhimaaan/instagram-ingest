@@ -21,7 +21,7 @@ cookies, and a Composio→Notion connection.
 Tell the user to run these in Claude Code (these are Claude Code slash commands — the user
 runs them, you cannot):
 ```
-/plugin marketplace add riddhimanbania/instagram-ingest
+/plugin marketplace add riddhimaaan/instagram-ingest
 /plugin install instagram-ingest@instagram-ingest
 ```
 The plugin files land under the user's Claude plugins directory. Find that directory — it is
@@ -29,7 +29,7 @@ the value of `${CLAUDE_PLUGIN_ROOT}` when the plugin runs, typically
 `~/.claude/plugins/marketplaces/instagram-ingest` or similar. Call it `$PLUGIN` below.
 
 > If the user would rather clone the repo directly, `git clone
-> https://github.com/riddhimanbania/instagram-ingest` and use the clone as `$PLUGIN`.
+> https://github.com/riddhimaaan/instagram-ingest` and use the clone as `$PLUGIN`.
 
 ## Step 2 — Install system + Python dependencies
 Run the installer (idempotent, safe to re-run). It installs ffmpeg via the system package

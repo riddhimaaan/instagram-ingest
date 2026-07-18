@@ -33,7 +33,7 @@ enabled (that's how it writes to Notion).
 
 **1. Add the plugin** (in Claude Code):
 ```
-/plugin marketplace add riddhimanbania/instagram-ingest
+/plugin marketplace add riddhimaaan/instagram-ingest
 /plugin install instagram-ingest@instagram-ingest
 ```
 
@@ -64,7 +64,7 @@ All green? Run `/ingest <url>`. 🎉
 
 Don't want to read docs? Paste this to your AI assistant (Claude Code, Cursor, Codex, …):
 
-> Install the Claude Code plugin at **https://github.com/riddhimanbania/instagram-ingest**
+> Install the Claude Code plugin at **https://github.com/riddhimaaan/instagram-ingest**
 > for me. Follow its `docs/AI-INSTALL.md` runbook step by step.
 
 The [`docs/AI-INSTALL.md`](docs/AI-INSTALL.md) runbook is written for an AI agent to execute:

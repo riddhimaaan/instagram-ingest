@@ -3,8 +3,8 @@
   "version": "0.2.0",
   "description": "Give it an Instagram reel/post/carousel URL. It downloads the media, extracts the real text (verbatim slide copy or a Whisper transcript), and saves a clean, formatted row to your Notion database via Composio. Media stays local.",
   "author": { "name": "Riddhiman Bania" },
-  "homepage": "https://github.com/riddhimanbania/instagram-ingest",
-  "repository": "https://github.com/riddhimanbania/instagram-ingest",
+  "homepage": "https://github.com/riddhimaaan/instagram-ingest",
+  "repository": "https://github.com/riddhimaaan/instagram-ingest",
   "license": "MIT",
   "keywords": ["instagram", "notion", "composio", "whisper", "transcription", "content", "reels", "carousel"]
 }
