@@ -1,0 +1,7 @@
+# Python tools installed into an isolated environment by scripts/setup.sh.
+# gallery-dl  -> downloads IG posts/carousels in order (primary downloader)
+# yt-dlp      -> fallback downloader for reels/video
+# faster-whisper -> local speech-to-text for reel transcripts (CPU, int8)
+gallery-dl>=1.27
+yt-dlp>=2024.0.0
+faster-whisper>=1.0.0

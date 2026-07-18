@@ -1,0 +1,20 @@
+# --- credentials & user config (never commit) ---
+config/cookies.txt
+cookies.txt
+config/notion.json
+
+# --- downloaded media / working data ---
+ig_ingest/
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# --- logs & python caches ---
+*.log
+.gdl.log
+__pycache__/
+*.pyc
+.venv/
+venv/

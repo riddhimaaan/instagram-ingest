@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "instagram-ingest",
+  "description": "Instagram → Notion ingest plugin for Claude Code.",
+  "owner": {
+    "name": "Riddhiman Bania",
+    "url": "https://github.com/riddhimanbania"
+  },
+  "plugins": [
+    {
+      "name": "instagram-ingest",
+      "description": "Give it an Instagram reel/post/carousel URL. It downloads the media, extracts the real text (verbatim slide copy or a Whisper transcript), and saves a clean, formatted row to your Notion database via Composio. Media stays local.",
+      "author": { "name": "Riddhiman Bania" },
+      "category": "productivity",
+      "source": "."
+    }
+  ]
+}
